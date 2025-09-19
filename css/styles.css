@@ -1,0 +1,202 @@
+body{
+    font-family: "Helvetica Neue", Helvetica, Arial, Sans-serif; 
+	/* Set all font in the page to Helvetica with font formatting */
+	font-size: 100%; /* Generally set the font-size to 100% in the body 
+	                    - you can then change with em in the other areas */
+	line-height: 1.7em; /* The line-height property in CSS controls the space 
+	                       between lines of text. */
+	color: #000000; /* Hex Color Black */
+	background-image:url('image/light yellow.jpg');
+}
+
+a {	
+	color: #351c75;
+	text-decoration: none;
+}
+
+a:hover {	
+	color: #0F4970;
+	text-decoration: underline;
+}
+
+#top_row nav{
+	text-align:center;
+	background:pink;
+}
+
+#top_row nav a {
+	text-align:center;
+	font-size: 1.5em;
+	font-weight: 400;
+	padding: 1em;
+	color: white;
+}
+
+#top_row nav a.selected {
+	color: #008b8b;	
+}
+#top_row nav a.selected:hover {
+	color:darkcyan;	
+}
+
+#top_row nav a:hover {	
+	color: darkcyan;
+}
+
+#top_row h1{
+	font-size:4em;
+	font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+	color:lightpink;
+	text-shadow: darkcyan 1px 1px 2px;
+}
+
+#banner h1{
+	font-size:3em;
+	text-align:center;
+    color:white;
+	text-shadow: #000 1px 1px 2px;
+}
+
+#banner h3{
+	font-size:2em;
+	text-align:center;
+    color:lavenderblush;
+	text-shadow: #000 1px 1px 2px;
+}
+
+#banner{
+    background-image:url('image/banner.jpeg');
+	background-repeat:no-repeat;
+    background-size:100% 100%;
+}
+
+#top_row img{
+	float:left;
+}
+
+
+footer{ 	
+	text-align:center;
+	margin: 0;
+	padding: .5em;
+	color: #333333;
+	font-size: 1em;
+	border-top: 1px dotted #cccccc;
+	line-height:.75em;
+}
+
+#info{
+	text-align:center;
+	margin: 0;
+	padding: .5em;
+	color: #333333;
+	font-size: .813em;
+	border-top: 1px dotted #cccccc;
+	line-height:.75em;
+}
+
+#content nav{
+	text-align:center;
+	color:pink;
+	font-size:1.5em;
+	text-shadow: darkcyan 1px 1px 2px;
+}
+
+#content nav a{
+	padding:1em;
+	color:white;
+	background:lightpink;
+}
+
+#content nav a:hover{
+	background:darksalmon;
+}
+
+#tabs{
+	text-align:center;
+	background:lavenderblush;
+}
+
+#tabs ul{
+	background:pink;
+}
+
+#tabs a{
+	color:darkcyan;
+	background:lavenderblush;
+}
+
+#tabs a:hover{
+	text-decoration:underline;
+}
+
+#order nav{
+	text-align:center;
+}
+
+#order nav a{
+	line-height:2em;
+	color:white;
+	background:pink;
+	font-size:2em;
+}
+
+#order nav a:hover{
+	line-height:2em;
+	color:darkcyan;
+	background:pink;
+	font-size:2em;
+}
+
+button{
+	background:pink;
+	color:white;
+
+}
+
+#table{
+	text-align:center;
+}
+
+#table label{
+	font-size:1em;
+}
+
+#table legend{
+	font-size:1.25em;
+}
+
+#table button{
+	font-size:1.5em;
+}
+
+#content-gallery{
+	text-align:center;
+}
+
+#maps{
+	text-align:center;
+}
+
+table{
+	width: 75%;
+	border-style: solid;
+	border-width: 3px;
+	border-color: #075F8A;
+	border-spacing: 3px;
+	margin: auto;
+	table-layout: auto;
+	border-collapse: collapse;
+}
+
+th {
+	height: 40px;
+	font-weight: bold;
+}
+th, td {
+	padding: 2px;
+	text-align: center;
+	border-style: solid;
+	border-width: 1px;
+	color: #333333;
+}

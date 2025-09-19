@@ -1,0 +1,83 @@
+<!DOCTYPE html> 	<!-- Tells the browser this is HTML 5 -->
+<html lang="en"> 	<!-- Root of the html document and is in English -->
+<head> <!-- The head is where the title and meta data are contained and not directly seen by the user -->
+    <!-- META tags help search engines identify your content more easily -->
+    <meta charset="utf-8" /> <!-- Specifies the character encoding for the HTML document -->
+    <meta name="author" content="Zimeng Wang">
+    <meta name="keywords" content="Pamela's Diner">
+    <meta name="description" content="Pamela's Diner Webpage">
+    <title>Pamela's Diner Webpage</title>
+
+    <!-- Add all stylesheet references -->
+    <link rel="stylesheet" media="all" type="text/css" href="css/styles.css">
+    <link rel="stylesheet" media="all" type="text/css" href="css/jquery-ui.css" />
+    <!-- Add all JavaScript Library references -->
+    <script src="js/jquery-3.6.0.min.js" type="text/javascript">  </script>
+    <script src="js/jquery-ui.min.js" type="text/javascript">  </script>
+    <script src="js/scripts.js" type="text/javascript"> </script>  
+
+    <script>
+		$(function() {
+		  	$( "#tabs" ).tabs({
+		    	event: "mouseover"
+		  	});
+		});
+    </script>
+
+    <style>
+        #banner{
+            background-image:url('images/banner.jpeg');
+        }
+        body{
+            background-image:url('images/light\ yellow.jpg');
+        }
+    </style>
+
+</head>
+
+<body>
+    <div id="container">
+        <div id="top_row">
+            <header>
+                <a href="index.html">
+                    <img src="images/logo.webp" alt="logo" width="120">
+                    </a>
+            <br>
+            <h1>Pamela's Diner</h1>
+            </header>
+            <nav>
+                <a href="index.html">Home</a> 
+                <a href="menu.html">Menu</a>
+			    <a href="order.html">Order Online</a> 
+			    <a href="contact.html">Contact & Info</a>
+                <a href="review.html">What Everyone's Saying</a>
+            </nav>
+        </div>
+        <div id="maps">
+            <h3>Pamela's Diner Forbes Ave</h3>
+            <p>3703 Forbes Ave, Pittsburgh, PA 15213</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3036.535915677584!2d-79.95976648443322!3d40.44127407936212!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8834f229e57e54fb%3A0x85711e3bfcf4be29!2sPamela&#39;s%20Diner!5e0!3m2!1sen!2sus!4v1648785420605!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <h3>Pamela's Diner Strip District</h3>
+            <p>60 21st St, Pittsburgh, PA 15222</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d285.74835688020596!2d-79.98367045029983!3d40.4518208536967!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8834f3dcdf678413%3A0x2b6723dae7142a78!2sPamela&#39;s%20Diner!5e0!3m2!1sen!2sus!4v1648785680962!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <h3>Pamela's Diner Walnut St.</h3>
+            <p>5527 Walnut St, Pittsburgh, PA 15232</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12144.27626489836!2d-79.9328222!3d40.4516083!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x21ad7841ff8f2025!2sPamela&#39;s%20%7C%20P%26G%20Diner!5e0!3m2!1sen!2sus!4v1648785769476!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <h3>Pamela's Diner Mt. Lebanon</h3>
+            <p>427 Washington Rd, Pittsburgh, PA 15228</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3039.030601398664!2d-80.04597728460503!3d40.386014379368675!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8834f772eb5bedf9%3A0xb890d5008369a327!2s427%20Washington%20Rd%2C%20Mt%20Lebanon%2C%20PA%2015228!5e0!3m2!1sen!2sus!4v1648785836766!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <footer>
+            <div id="info">
+                <h3>Contact Info</h3>
+                <p>Address: 60 21st St, Pittsburgh, PA 15222</p>
+                <p>Phone: +1 (412) 422-9457</p>
+                <p>Email: info@pamelasdiner.com</p>
+                <a href="https://www.instagram.com/pamelasdiner/?hl=en"><img src="images/insta.png" alt="instaLogo" width="25" height="25"></a>
+                <a href="https://www.facebook.com/pamelasdiner/"><img src="images/facebook.png" width="25" height="25"></a>
+            </div>
+            &copy; 2021 Pamela's Diner <br/>
+        </footer>
+    </div>
+</body>
+</html>

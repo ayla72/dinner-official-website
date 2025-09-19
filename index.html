@@ -1,0 +1,123 @@
+<!DOCTYPE html> 	<!-- Tells the browser this is HTML 5 -->
+<html lang="en"> 	<!-- Root of the html document and is in English -->
+<head> <!-- The head is where the title and meta data are contained and not directly seen by the user -->
+    <!-- META tags help search engines identify your content more easily -->
+    <meta charset="utf-8" /> <!-- Specifies the character encoding for the HTML document -->
+    <meta name="author" content="Zimeng Wang">
+    <meta name="keywords" content="Pamela's Diner">
+    <meta name="description" content="Pamela's Diner Webpage">
+    <title>Pamela's Diner Webpage</title>
+
+    <!-- Add all stylesheet references -->
+    <link rel="stylesheet" media="all" type="text/css" href="css/styles.css">
+    <link rel="stylesheet" media="all" type="text/css" href="css/jquery-ui.css" />
+    <!-- Add all JavaScript Library references -->
+    <script src="js/jquery-3.6.0.min.js" type="text/javascript">  </script>
+    <script src="js/jquery-ui.min.js" type="text/javascript">  </script>
+    <script src="js/scripts.js" type="text/javascript"> </script>  
+
+    <script>
+		$(function() {
+		  	$( "#tabs" ).tabs({
+		    	event: "mouseover"
+		  	});
+		});
+    </script>
+
+    <style>
+        #banner{
+            background-image:url('images/banner.jpeg');
+        }
+        body{
+            background-image:url('images/light\ yellow.jpg');
+        }
+    </style>
+
+</head>
+
+<body>
+    <div id="container">
+        <div id="top_row">
+            <header>
+                <a href="index.html">
+                    <img src="images/logo.webp" alt="logo" width="120">
+                    </a>            
+                    <br>
+            <h1>Pamela's Diner</h1>
+            </header>
+            <nav>
+                <a href="index.html" class="selected">Home</a> 
+                <a href="menu.html">Menu</a>
+			    <a href="order.html">Order Online</a> 
+			    <a href="contact.html">Contact & Info</a>
+                <a href="review.html">What Everyone's Saying</a>
+            </nav>
+        </div>
+
+        <div id="content">
+            <div id="banner">
+                <br><br><br><br><br><br>
+                <h1>93 Years of Tradition</h1>
+                <h3>Serving the BEST BREAKFAST in Pittsburgh since 1980.</h3>
+                <br><br><br><br><br><br>
+            </div>
+            <div id="tabs">
+                <ul>
+                    <li><a href="#tabs-1">Store</a></li>
+			        <li><a href="#tabs-2">Food at Pamela</a></li>
+			        <li><a href="#tabs-3">People at Pamela</a></li>
+                </ul>
+                <div id="tabs-1">
+                    <p>Proin elit arcu, rutrum commodo, vehicula tempus, commodo a, risus. Curabitur nec arcu. Donec 
+                    sollicitudin mi sit amet mauris. Nam elementum quam ullamcorper ante. Etiam aliquet massa et lorem. 
+                    Mauris dapibus lacus auctor risus. Aenean tempor ullamcorper leo. Vivamus sed magna quis ligula 
+                    eleifend adipiscing. Duis orci. Aliquam sodales tortor vitae ipsum. Aliquam nulla. D
+                    uis aliquam molestie erat.</p>
+                    <img src="images/store.jpeg" alt="store">
+                </div>
+                                                                                
+                <div id="tabs-2">
+                    <p>Morbi tincidunt, dui sit amet facilisis feugiat, odio metus gravida ante, ut pharetra 
+                    massa metus id nunc. Duis scelerisque molestie turpis. Sed fringilla, massa eget luctus malesuada, 
+                    metus eros molestie lectus, ut tempus eros massa ut dolor. Aenean aliquet fringilla sem. 
+                    Suspendisse sed ligula in ligula suscipit aliquam. Praesent in eros vestibulum mi adipiscing adipiscing. 
+                    Morbi facilisis. Curabitur ornare consequat nunc. Aenean vel metus. Ut posuere viverra nulla. 
+                    Aliquam erat volutpat. Pellentesque convallis.</p>
+                    <img src="images/food.jpeg" alt="food">
+                </div>
+                                                                                 
+                <div id="tabs-3">
+                    <p>Mauris eleifend est et turpis. Duis id erat. Suspendisse potenti. Aliquam vulputate, 
+                    pede vel vehicula accumsan, mi neque rutrum erat, eu congue orci lorem eget lorem. Vestibulum non ante.
+                     Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. 
+                     Fusce sodales. Quisque eu urna vel enim commodo pellentesque.</p>
+                     <img src="images/people.webp">
+                </div>
+            </div>
+            <div id="nav">
+                <nav>
+                    <h3>More Info</h3>
+                    <br>
+                    <a href="location.html">Location</a>
+                    <a href="https://www.instagram.com/pamelasdiner/?hl=en">Follow Us on Instagram</a>
+                    <a href="order.html">Order Now</a>
+                    <a href="contact.html">Contact Us</a>
+                    <br><br>
+                </nav>
+            </div>
+        </div>
+        <footer>
+
+            <div id="info">
+                <h3>Contact Info</h3>
+                <p>Address: 60 21st St, Pittsburgh, PA 15222</p>
+                <p>Phone: +1 (412) 422-9457</p>
+                <p>Email: info@pamelasdiner.com</p>
+                <a href="https://www.instagram.com/pamelasdiner/?hl=en"><img src="images/insta.png" alt="instaLogo" width="25" height="25"></a>
+                <a href="https://www.facebook.com/pamelasdiner/"><img src="images/facebook.png" width="25" height="25"></a>
+            </div>
+            &copy; 2021 Pamela's Diner <br/>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html> 	<!-- Tells the browser this is HTML 5 -->
+<html lang="en"> 	<!-- Root of the html document and is in English -->
+<head> <!-- The head is where the title and meta data are contained and not directly seen by the user -->
+    <!-- META tags help search engines identify your content more easily -->
+    <meta charset="utf-8" /> <!-- Specifies the character encoding for the HTML document -->
+    <meta name="author" content="Zimeng Wang">
+    <meta name="keywords" content="Pamela's Diner">
+    <meta name="description" content="Pamela's Diner Webpage">
+    <title>Pamela's Diner Webpage</title>
+
+    <!-- Add all stylesheet references -->
+    <link rel="stylesheet" media="all" type="text/css" href="css/styles.css">
+    <link rel="stylesheet" media="all" type="text/css" href="css/jquery-ui.css" />
+    <!-- Add all JavaScript Library references -->
+    <script src="js/jquery-3.6.0.min.js" type="text/javascript">  </script>
+    <script src="js/jquery-ui.min.js" type="text/javascript">  </script>
+    <script src="js/scripts.js" type="text/javascript"> </script>  
+
+    <script>
+		$(function() {
+		  	$( "#tabs" ).tabs({
+		    	event: "mouseover"
+		  	});
+		});
+    </script>
+
+    <style>
+        #banner{
+            background-image:url('images/banner.jpeg');
+        }
+        body{
+            background-image:url('images/light\ yellow.jpg');
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container">
+        <div id="top_row">
+            <header>
+                <a href="index.html">
+                    <img src="images/logo.webp" alt="logo" width="120">
+                    </a>
+            <br>
+            <h1>Pamela's Diner</h1>
+            </header>
+            <nav>
+                <a href="index.html">Home</a> 
+                <a href="menu.html">Menu</a>
+			    <a href="order.html">Order Online</a> 
+			    <a href="contact.html" class="selected">Contact & Info</a>
+                <a href="review.html">What Everyone's Saying</a>
+            </nav>
+        </div>
+        <div id="table"> <!-- Use div tag with an attribute of an id = content (i.e., this div's unique name) -->
+            <br>
+            <table>
+                <tr>
+                <th colspan="2">Store Information</th>
+                </tr>
+                <td>Address</td>
+                <td>60 21st St, Pittsburgh, PA 15222</td> 
+                <tr>
+                <td>Phone Number</td>
+                <td>+1 (412) 422-9457</td> 
+                </tr>
+                <tr>
+                <td>Email</td>
+                <td>info@pamelasdiner.com</td> 
+                </tr>
+                <tr>
+                <td>Working Hours</td>
+                <td>Monday to Sunday: 8am to 2pm</td>
+                </tr>
+            </table> 
+            <h3>Contact Us</h3>
+            <p>Please fill in the below table to send messages.</p>
+            <form onsubmit="return validate()">
+            <fieldset>
+                <legend>Tell me more about yourself</legend>
+                <label for="uname">Name:</label>
+                <input type="text" id="uname" name="uname" value="Your Name" size="20" maxlength ="250" required><br/><br/>
+                <label for="zip">Zipcode:</label>
+                <input type="text" id="zipcode" name="zipcode" value="" size="20" maxlength="5"><br>
+            </fieldset>
+            <fieldset>
+                <legend>Tell us about your thoughts on Pamela!</legend>
+                <label for="message">Message:</label> <br/>
+                <textarea id="message" name="message" rows="10" cols="50" maxlength="1000"> </textarea><br/><br/>
+            </fieldset>
+            <fieldset>
+                <legend>Let's stay in touch</legend>
+                <label>Please indicate if you want to receive newsletter via email:</label><br/>
+                <input type="checkbox" id="signup" name="signup" value="yes">Yes, please update me!<br/><br/>
+                <label for="email">Please provide your email address:</label>
+                <input type="email" id="email" name="email" value="" placeholder = "abc@defg.com" size="20" maxlength="50" required><br/><br/>
+            </fieldset>
+            <fieldset>
+                  <input type ="image" src="images/submit.png" alt="Submit" name= "btnimage">
+            </fieldset>
+            </form>
+        </div>
+        <footer>
+            <div id="info">
+                <h3>Contact Info</h3>
+                <p>Address: 60 21st St, Pittsburgh, PA 15222</p>
+                <p>Phone: +1 (412) 422-9457</p>
+                <p>Email: info@pamelasdiner.com</p>
+                <a href="https://www.instagram.com/pamelasdiner/?hl=en"><img src="images/insta.png" alt="instaLogo" width="25" height="25"></a>
+                <a href="https://www.facebook.com/pamelasdiner/"><img src="images/facebook.png" width="25" height="25"></a>
+            </div>
+            &copy; 2021 Pamela's Diner <br/>
+        </footer>
+    </div>
+</body>
+</html>
